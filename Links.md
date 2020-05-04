@@ -20,4 +20,7 @@
 
 # Misc
 [draw.io](Https://draw.io)
+
 [▶️ Automated Testing for Terraform, Docker, Packer, Kubernetes, and More](https://www.infoq.com/presentations/automated-testing-terraform-docker-packer/)
+
+[📝 Online migrations at scale](https://stripe.com/blog/online-migrations)

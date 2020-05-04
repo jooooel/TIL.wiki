@@ -19,7 +19,7 @@
 [📝 In depth guide to running Elasticsearch in production](https://facinating.tech/2020/02/22/in-depth-guide-to-running-elasticsearch-in-production/)
 
 # Misc
-[draw.io](Https://draw.io)
+[😀 draw.io](Https://draw.io)
 
 [▶️ Automated Testing for Terraform, Docker, Packer, Kubernetes, and More](https://www.infoq.com/presentations/automated-testing-terraform-docker-packer/)
 

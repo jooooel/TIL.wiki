@@ -1,6 +1,8 @@
 # .NET
 [📝 ASP.NET Core Apps Observability](https://devblogs.microsoft.com/aspnet/observability-asp-net-core-apps/) - Logging, metrics, tracing
+
 [📝 .NET Core Web API Metrics with Prometheus and Grafana](https://medium.com/@dale.bingham_30375/net-core-web-api-metrics-with-prometheus-and-grafana-fe84a52d9843)
+
 [📝 Improvements in .NET Core 3.0 for troubleshooting and monitoring distributed apps](https://devblogs.microsoft.com/aspnet/improvements-in-net-core-3-0-for-troubleshooting-and-monitoring-distributed-apps/)
 
 # Microservices 

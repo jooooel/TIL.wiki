@@ -9,6 +9,9 @@
 [🎧 The monolith vs microservices debate](https://changelog.com/gotime/126)
 
 # Infrastructure
+## Docker
+[🐋 .NET Client for Docker Remote API](https://github.com/dotnet/Docker.DotNet)
+
 ## Kubernetes
 [▶️ Navigating microservices with .NET Core - Ryan Nowak](https://www.youtube.com/watch?v=Z3G5SJQVMno)
 

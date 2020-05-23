@@ -33,6 +33,8 @@
 [📝 In depth guide to running Elasticsearch in production](https://facinating.tech/2020/02/22/in-depth-guide-to-running-elasticsearch-in-production/)
 
 # Misc
+[🌮 Pacco](https://github.com/devmentors/Pacco) - Full Microservice example using Prometheus, Grafana, Jaeger, etc...
+
 [😀 draw.io](Https://draw.io) - Draw charts and architecture diagrams
 
 [🎧 Challenges of distributed messaging systems](https://overcast.fm/+GnKaVgiQM) - NATS

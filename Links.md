@@ -37,7 +37,7 @@
 
 [😀 draw.io](Https://draw.io) - Draw charts and architecture diagrams
 
-[🎧 Challenges of distributed messaging systems](https://overcast.fm/+GnKaVgiQM) - NATS
+[🎧 Challenges of distributed messaging systems](https://overcast.fm/+GnKaVgiQM) - Talking about NATS. Fully distributed fast messaging system. 
 
 [▶️ Automated Testing for Terraform, Docker, Packer, Kubernetes, and More](https://www.infoq.com/presentations/automated-testing-terraform-docker-packer/)
 

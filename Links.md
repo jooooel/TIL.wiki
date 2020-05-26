@@ -23,6 +23,8 @@
 ## Kubernetes
 [▶️ Navigating microservices with .NET Core - Ryan Nowak](https://www.youtube.com/watch?v=Z3G5SJQVMno)
 
+[🎧 Ingress and the Service APIs](https://overcast.fm/+MqPmCnAUo)
+
 ## Cassandra
 [▶️ Introduction to Apache Cassandra](https://www.youtube.com/watch?v=B_HTdrTgGNs)
  

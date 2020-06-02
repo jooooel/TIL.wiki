@@ -16,6 +16,8 @@
 # Microservices 
 [🎧 The monolith vs microservices debate](https://changelog.com/gotime/126)
 
+[🎧 Sam Newman: Monolith to Microservices](https://overcast.fm/+GdnUR3zCs)
+
 # Infrastructure
 ## Docker
 [🐋 .NET Client for Docker Remote API](https://github.com/dotnet/Docker.DotNet)
@@ -24,6 +26,8 @@
 [▶️ Navigating microservices with .NET Core - Ryan Nowak](https://www.youtube.com/watch?v=Z3G5SJQVMno)
 
 [🎧 Ingress and the Service APIs](https://overcast.fm/+MqPmCnAUo)
+
+[🎧 Cert-manager](https://overcast.fm/+MqPmR0VkU)
 
 ## Cassandra
 [▶️ Introduction to Apache Cassandra](https://www.youtube.com/watch?v=B_HTdrTgGNs)
@@ -36,6 +40,8 @@
 
 # Misc
 [🌮 Pacco](https://github.com/devmentors/Pacco) - Full Microservice example using Prometheus, Grafana, Jaeger, etc...
+
+[🎧 Azure Pipelines](https://overcast.fm/+Ir1SOLEvE)
 
 [😀 draw.io](Https://draw.io) - Draw charts and architecture diagrams
 

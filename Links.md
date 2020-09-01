@@ -1,4 +1,6 @@
 # .NET
+[📝 Performance best practices with gRPC](https://docs.microsoft.com/sv-se/aspnet/core/grpc/performance?view=aspnetcore-5.0)
+
 [📝 dotnet-monitor](https://devblogs.microsoft.com/dotnet/introducing-dotnet-monitor/) - Expose diagnostics via REST API
 
 [📝 ASP.NET Core Apps Observability](https://devblogs.microsoft.com/aspnet/observability-asp-net-core-apps/) - Logging, metrics, tracing

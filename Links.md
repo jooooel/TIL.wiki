@@ -43,6 +43,8 @@
 
 [📝 Scaling SignalR Core Web Applications With Kubernetes](https://medium.com/swlh/scaling-signalr-core-web-applications-with-kubernetes-fca32d787c7d)
 
+[📝 Use Terraform to Create and Manage a HA AKS Kubernetes Cluster in Azure](https://codersociety.com/sv/blog/articles/terraform-azure-kubernetes)
+
 ## Cassandra
 [▶️ Introduction to Apache Cassandra](https://www.youtube.com/watch?v=B_HTdrTgGNs)
  

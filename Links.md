@@ -36,6 +36,8 @@
 ## Docker
 [🐋 .NET Client for Docker Remote API](https://github.com/dotnet/Docker.DotNet)
 
+[📝 Run more stuff in Docker](https://jonathan.bergknoff.com/journal/run-more-stuff-in-docker/) - Use Docker and aliases instead of installing a lot of different cli tools.
+
 ## Kubernetes
 [▶️ Navigating microservices with .NET Core - Ryan Nowak](https://www.youtube.com/watch?v=Z3G5SJQVMno)
 

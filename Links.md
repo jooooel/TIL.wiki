@@ -80,3 +80,6 @@
 [▶️ Automated Testing for Terraform, Docker, Packer, Kubernetes, and More](https://www.infoq.com/presentations/automated-testing-terraform-docker-packer/)
 
 [📝 Online migrations at scale](https://stripe.com/blog/online-migrations)
+
+# Golang
+[📝 Learn Go in ~5mins](https://gist.github.com/prologic/5f6afe9c1b98016ca278f4d507e65510)

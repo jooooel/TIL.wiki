@@ -71,6 +71,9 @@
 
 [📝 Deploying Terraform Infrastructure using Azure DevOps Pipelines Step by Step](https://gmusumeci.medium.com/deploying-terraform-infrastructure-using-azure-devops-pipelines-step-by-step-advanced-1281b4ee15d1)
 
+## Kustomize
+[▶️ Kubernetes deployments with Flux v2: introduction to kustomize](https://www.youtube.com/watch?v=btqZkVQIdd8) - Great video with a tutorial showing how Kustomize works
+
 ## Monitoring
 [🎧 Grafana](https://softwareengineeringdaily.com/2020/06/11/grafana-with-torkel-odegaard/?utm_source=rss&utm_medium=rss&utm_campaign=grafana-with-torkel-odegaard)
 
